@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Azlan Shah | Contact</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- CUSTOM CURSOR -->
+    <div class="custom-cursor"></div>
+
+    <!-- VIBRANT CSS LOADER -->
+    <div id="loader">
+        <div class="loader-bg"></div>
+        <div class="loader-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="loader-content">
+            <h1 class="progress-text">0%</h1>
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="logo">Azlan Shah</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="work.html">Work</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero section" style="padding-bottom: 2rem;">
+            <div class="hero-content" style="max-width: 800px;">
+                <h1 class="hero-title">Let's Create <br><span class="highlight">Together.</span></h1>
+                <p class="hero-subtitle">Whether you have a massive enterprise application in mind or need a sleek marketing website, I am always open to discussing new engineering challenges. Drop me a line below.</p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section" style="padding-top: 0;">
+            <div class="contact-wrapper">
+                
+                <!-- Contact Info left -->
+                <div class="contact-info gs-reveal">
+                    <h3>Get In Touch</h3>
+                    <p style="color: var(--text-muted); font-size: 1.1rem; margin-bottom: 3rem; line-height: 1.8;">Filling out this form is the quickest way to get my attention. Alternatively, if forms aren't your style, you can reach out through conventional direct channels listed below.</p>
+                    
+                    <div class="info-item">
+                        <label>Email</label>
+                        <a href="mailto:hello@azlanshah.dev">imshahazlan@gmail.com</a>
+                    </div>
+                    
+                    <div class="info-item">
+                        <label>WhatsApp</label>
+                        <a href="tel:+1234567890">+92 300 2940092</a>
+                    </div>
+                    
+                    <!-- <div class="info-item">
+                        <label>Location Base</label>
+                        <a href="#" style="pointer-events: none;">Remote Worldwide (Base: New York, USA)</a>
+                    </div> -->
+
+                    <!-- <div style="margin-top: 3rem; display: flex; gap: 1.5rem;">
+                        <a href="#" class="btn outline-btn" style="padding: 0.8rem 1.5rem; border-radius: 10px;">Twitter</a>
+                        <a href="#" class="btn outline-btn" style="padding: 0.8rem 1.5rem; border-radius: 10px;">LinkedIn</a>
+                    </div> -->
+                </div>
+
+                <!-- Contact Form right -->
+                <div class="gs-reveal" style="background: var(--surface); padding: 4rem; border-radius: 20px; border: 1px solid rgba(255,255,255,0.05);">
+                    <form onsubmit="event.preventDefault(); alert('Message sent successfully! (Placeholder logic)');">
+                        <div class="input-group">
+                            <input type="text" id="name" required>
+                            <label for="name" class="floating">Your Full Name</label>
+                        </div>
+                        
+                        <div class="input-group">
+                            <input type="email" id="email" required>
+                            <label for="email" class="floating">Your Email Address</label>
+                        </div>
+                        
+                        <div class="input-group">
+                            <input type="text" id="subject" required>
+                            <label for="subject" class="floating">Project Subject / Budget Estimate</label>
+                        </div>
+                        
+                        <div class="input-group">
+                            <textarea id="message" required></textarea>
+                            <label for="message" class="floating">Detailed Project Description</label>
+                        </div>
+                        
+                        <button type="submit" class="btn primary-btn" style="margin-top: 1rem; width: 100%;">Send Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="section" style="background-color: var(--bg-color);">
+            <div class="section-title gs-reveal" style="text-align: center;">
+                <h2>Common <span>Questions.</span></h2>
+                <p class="hero-subtitle" style="margin: 0 auto;">Answers to typical client inquiries before reaching out.</p>
+            </div>
+            
+            <div class="faq-container gs-reveal">
+                <!-- FAQ 1 -->
+                <div class="faq-item">
+                    <div class="faq-q">What is your typical project timeline? <span>+</span></div>
+                    <div class="faq-a">
+                        It entirely depends on the scope. A simple static landing page might take less than 1-2 weeks, while a full-scale SaaS dashboard with backend integrations can require 3 to 6 months. After our discovery call, I always present a rigidly defined estimate.
+                    </div>
+                </div>
+                
+                <!-- FAQ 2 -->
+                <div class="faq-item">
+                    <div class="faq-q">Do you handle both design and development? <span>+</span></div>
+                    <div class="faq-a">
+                        Yes! I am a full-stack engineer with an intensive UI/UX design background. I can take a project from an abstract brainstorm onto Figma, code it using React/Vue, attach a robust backend, and deploy it onto AWS seamlessly.
+                    </div>
+                </div>
+                
+                <!-- FAQ 3 -->
+                <div class="faq-item">
+                    <div class="faq-q">What is your billing structure? <span>+</span></div>
+                    <div class="faq-a">
+                        I typically work on a fixed-bid milestone basis for tightly-scoped projects to protect both of our budgets. For long-term or highly fluid agile architectures, I operate on a weekly retainer or hourly model.
+                    </div>
+                </div>
+                
+                <!-- FAQ 4 -->
+                <div class="faq-item">
+                    <div class="faq-q">Do you offer post-launch maintenance? <span>+</span></div>
+                    <div class="faq-a">
+                        Absolutely. The digital world evolves rapidly. I offer customized monthly maintenance packages that include database backups, dependency upgrades, security patching, and minor feature additions.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div style="max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 2rem;">
+                <div class="logo">Azlan Shah.</div>
+                <div>
+                    <a href="#" style="color: var(--text-main); text-decoration: none; margin-left: 1.5rem;">Twitter</a>
+                    <a href="#" style="color: var(--text-main); text-decoration: none; margin-left: 1.5rem;">LinkedIn</a>
+                    <a href="#" style="color: var(--text-main); text-decoration: none; margin-left: 1.5rem;">GitHub</a>
+                    <a href="#" style="color: var(--text-main); text-decoration: none; margin-left: 1.5rem;">Dribbble</a>
+                </div>
+            </div>
+            <p style="margin-top: 3rem; color: var(--text-muted);">&copy; 2026 Azlan Shah. All Rights Reserved. Crafted with passion & code.</p>
+        </footer>
+    </main>
+
+    <!-- GSAP Libraries for Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

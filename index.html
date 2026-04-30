@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Azlan Shah | Vibrant Portfolio</title>
+    <style>
+        #my_photo{
+            width: 500px;
+            height: 700px;
+        }
+    </style>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Portfolio of Azlan Shah - Developer and Designer.">
+</head>
+<body>
+    <!-- CUSTOM CURSOR -->
+    <div class="custom-cursor"></div>
+
+    <!-- VIBRANT CSS LOADER -->
+    <div id="loader">
+        <div class="loader-bg"></div>
+        <div class="loader-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="loader-content">
+            <h1 class="progress-text">0%</h1>
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="logo">Azlan Shah</div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="work.html">Work</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero section">
+            <div class="hero-content">
+                <h1 class="hero-title">Engineering <br><span class="highlight">Digital Marvels.</span></h1>
+                <p class="hero-subtitle">I don't just write code; I architect robust, scalable, and awe-inspiring digital experiences. Bridging the gap between hyper-creative aesthetics and deeply technical engineering to build the future of the web.</p>
+                <a href="work.html" class="btn primary-btn">Explore My Work</a>
+                <a href="contact.html" class="btn outline-btn" style="margin-left: 1rem;">Let's Talk</a>
+            </div>
+            
+            <div class="hero-image-wrapper">
+                <!-- User profile image -->
+                <img id="my_photo" src="For portfolieo.jpeg">
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="section">
+            <div class="section-title gs-reveal">
+                <h2>My <span>Expertise.</span></h2>
+                <p class="hero-subtitle">Comprehensive solutions tailored to elevate your brand.</p>
+            </div>
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <div class="service-icon">✦</div>
+                    <h3 class="service-title">Front-End Engineering</h3>
+                    <p class="service-desc">Transforming complex logic into seamless, pixel-perfect interfaces using modern frameworks like React, Vue, and vanilla high-performance JS.</p>
+                    <ul style="margin-top: 1rem; color: var(--text-muted); list-style: none;">
+                        <li>• React & Next.js</li>
+                        <li>• Vue & Nuxt</li>
+                        <li>• Advanced Animations (GSAP)</li>
+                    </ul>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <div class="service-icon">❖</div>
+                    <h3 class="service-title">Back-End Architecture</h3>
+                    <p class="service-desc">Building resilient, secure, and scalable server-side applications, APIs, and microservices that power complex web platforms.</p>
+                    <ul style="margin-top: 1rem; color: var(--text-muted); list-style: none;">
+                        <li>• Node.js & Express</li>
+                        <li>• Python & Django</li>
+                        <li>• Database Design (SQL/NoSQL)</li>
+                    </ul>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <div class="service-icon">✧</div>
+                    <h3 class="service-title">UI/UX Design</h3>
+                    <p class="service-desc">Crafting highly intuitive, accessible, and user-centric designs that speak directly to your target audience while aligning with your brand identity.</p>
+                    <ul style="margin-top: 1rem; color: var(--text-muted); list-style: none;">
+                        <li>• Figma Prototyping</li>
+                        <li>• Wireframing</li>
+                        <li>• User Research & Testing</li>
+                    </ul>
+                </div>
+                <!-- Service 4 -->
+                <div class="service-card">
+                    <div class="service-icon">❂</div>
+                    <h3 class="service-title">Performance Optimization</h3>
+                    <p class="service-desc">Auditing, profiling, and eliminating bottlenecks. Delivering lightning-fast load times, flawless SEO performance, and high Lighthouse scores.</p>
+                    <ul style="margin-top: 1rem; color: var(--text-muted); list-style: none;">
+                        <li>• Web Vitals Tuning</li>
+                        <li>• Asset Optimization</li>
+                        <li>• Caching Strategies</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Values Section -->
+        <section class="section" style="background-color: var(--surface); margin-top: 4rem;">
+            <div class="section-title gs-reveal" style="text-align: center;">
+                <h2>Core <span>Values.</span></h2>
+                <p class="hero-subtitle" style="margin: 0 auto;">The foundational principles that drive every line of code I write.</p>
+            </div>
+            <div class="services-grid" style="max-width: 1200px; margin: 0 auto; gap: 4rem;">
+                <div class="gs-reveal" style="text-align: center;">
+                    <h3 style="font-family: var(--font-heading); font-size: 2rem; color: var(--accent); margin-bottom: 1rem;">01. Quality</h3>
+                    <p style="color: var(--text-muted);">I believe in uncompromising code quality. Every function, component, and architectural decision is meticulously crafted and rigorously tested to ensure unparalleled reliability over the application lifecycle.</p>
+                </div>
+                <div class="gs-reveal" style="text-align: center; transition-delay: 0.2s;">
+                    <h3 style="font-family: var(--font-heading); font-size: 2rem; color: var(--accent-secondary); margin-bottom: 1rem;">02. Innovation</h3>
+                    <p style="color: var(--text-muted);">The tech landscape moves fast. I prioritize continuous learning, integrating cutting-edge technologies, and pushing boundaries to ensure your product isn't just modern, but ahead of the curve.</p>
+                </div>
+                <div class="gs-reveal" style="text-align: center; transition-delay: 0.4s;">
+                    <h3 style="font-family: var(--font-heading); font-size: 2rem; color: var(--accent-tertiary); margin-bottom: 1rem;">03. Empathy</h3>
+                    <p style="color: var(--text-muted);">Empathy is at the core of great software. By deeply understanding the end-user's needs, frustrations, and goals, I design systems that feel natural, intuitive, and genuinely helpful.</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Live Statistics Counter -->
+        <section class="section" style="min-height: 50vh;">
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <div class="stat-num">50+</div>
+                    <div class="stat-text">Projects Successfully Delivered</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-num">12k+</div>
+                    <div class="stat-text">Hours of Deep Coding Engagements</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-num">100%</div>
+                    <div class="stat-text">Client Satisfaction & Retention Rate</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-num">8+</div>
+                    <div class="stat-text">Years of Direct Industry Experience</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Selected Work Snippet Section -->
+        <section class="section">
+            <div class="section-title gs-reveal" style="display: flex; justify-content: space-between; align-items: flex-end;">
+                <div>
+                    <h2>Selected <span>Work.</span></h2>
+                    <p class="hero-subtitle" style="margin-bottom: 0;">A glimpse into some of my proudest creations.</p>
+                </div>
+                <a href="work.html" class="btn outline-btn" style="padding: 0.8rem 1.5rem;">See All Work</a>
+            </div>
+            
+            <div class="portfolio-grid">
+                <!-- Snippet Item 1 -->
+                <div class="port-item">
+                    <img src="image.png">
+                    <div class="port-overlay">
+                        <h3 class="port-title">Learning platform</h3>
+                    </div>
+                </div>
+                <!-- Snippet Item 2 -->
+                <div class="port-item">
+                    <img src="Screenshot 2026-04-11 154255.png" alt="Finance Dashboard">
+                    <div class="port-overlay">
+                        <h3 class="port-title">Restaurant</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="section" style="background-color: var(--surface); margin-top: 4rem;">
+            <div class="section-title gs-reveal" style="text-align: center;">
+                <h2>Client <span>Love.</span></h2>
+                <p class="hero-subtitle" style="margin: 0 auto;">Words from some of the amazing people I've collaborated with.</p>
+            </div>
+            <div class="services-grid" style="max-width: 1000px; margin: 0 auto;">
+                <div class="service-card" style="position: relative;">
+                    <div style="font-size: 4rem; color: var(--accent); position: absolute; top: -10px; left: 20px; opacity: 0.2; font-family: serif;">"</div>
+                    <p style="font-size: 1.1rem; font-style: italic; margin-bottom: 2rem; position: relative; z-index: 2;">"Azlan completely revolutionized our online platform. The attention to detail, proactive communication, and ability to translate complex logic into a simple UI was nothing short of extraordinary."</p>
+                    <div style="display: flex; align-items: center; gap: 1rem;">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Client 1" style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover;">
+                        <div>
+                            <h4 style="font-family: var(--font-heading);">Sarah Jenkins</h4>
+                            <p style="color: var(--text-muted); font-size: 0.9rem;">CTO, TechNova Inc.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="service-card" style="position: relative;">
+                    <div style="font-size: 4rem; color: var(--accent-secondary); position: absolute; top: -10px; left: 20px; opacity: 0.2; font-family: serif;">"</div>
+                    <p style="font-size: 1.1rem; font-style: italic; margin-bottom: 2rem; position: relative; z-index: 2;">"Working with Azlan was the best investment we made this year. Not only did he deliver an incredibly fast and beautiful website, his insights on UX directly increased our conversion rate by 40%."</p>
+                    <div style="display: flex; align-items: center; gap: 1rem;">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Client 2" style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover;">
+                        <div>
+                            <h4 style="font-family: var(--font-heading);">Michael Chang</h4>
+                            <p style="color: var(--text-muted); font-size: 0.9rem;">Head of Product, FinServe</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="section" style="text-align: center; align-items: center; min-height: 60vh;">
+            <div class="gs-reveal" style="max-width: 800px;">
+                <h2 style="font-family: var(--font-heading); font-size: 4rem; font-weight: 800; margin-bottom: 2rem;">Ready to start your next great <span style="color: var(--accent);">project?</span></h2>
+                <p class="hero-subtitle" style="margin: 0 auto 3rem;">Let's combine your vision with my expertise to build something truly remarkable.</p>
+                <a href="contact.html" class="btn primary-btn" style="font-size: 1.2rem; padding: 1.5rem 3rem;">Start a Conversation</a>
+            </div>
+        </section>
+
+        <footer>
+            <div style="max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 2rem;">
+                <div class="logo">Azlan Shah.</div>
+                <div>
+                    <a href="#" style="color: var(--text-main); text-decoration: none; margin-left: 1.5rem;">Twitter</a>
+                    <a href="#" style="color: var(--text-main); text-decoration: none; margin-left: 1.5rem;">LinkedIn</a>
+                    <a href="#" style="color: var(--text-main); text-decoration: none; margin-left: 1.5rem;">GitHub</a>
+                    <a href="#" style="color: var(--text-main); text-decoration: none; margin-left: 1.5rem;">Dribbble</a>
+                </div>
+            </div>
+            <p style="margin-top: 3rem; color: var(--text-muted);">&copy; 2026 Azlan Shah. All Rights Reserved. Crafted with passion & code.</p>
+        </footer>
+    </main>
+
+    <!-- GSAP Libraries for Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

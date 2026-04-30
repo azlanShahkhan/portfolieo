@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Azlan Shah | About Me</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- CUSTOM CURSOR -->
+    <div class="custom-cursor"></div>
+
+    <!-- VIBRANT CSS LOADER -->
+    <div id="loader">
+        <div class="loader-bg"></div>
+        <div class="loader-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="loader-content">
+            <h1 class="progress-text">0%</h1>
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="logo">Azlan Shah</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="work.html">Work</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero section">
+            <div class="hero-content" style="max-width: 800px; margin: 0 auto; text-align: center;">
+                <h1 class="hero-title">The Story <br>Behind <span class="highlight">The Code.</span></h1>
+                <p class="hero-subtitle" style="margin: 0 auto 3rem;">I am a digital artisan, blending logic, creativity, and empathy. Allow me to take you through my journey of transforming pixels into meaningful platforms that touch the lives of users worldwide.</p>
+            </div>
+        </section>
+
+        <!-- Biography Section -->
+        <section class="section" style="padding-top: 0;">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center;">
+                <div class="gs-reveal">
+                    <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Workspace" style="width: 100%; border-radius: 20px; box-shadow: 0 20px 40px rgba(0,0,0,0.5);">
+                </div>
+                <div class="gs-reveal">
+                    <h2 style="font-family: var(--font-heading); font-size: 3rem; margin-bottom: 2rem; color: var(--accent-secondary);">Who I Am.</h2>
+                    <p style="font-size: 1.2rem; color: var(--text-muted); margin-bottom: 1.5rem; line-height: 1.8;">I didn't start my career in a conventional computer science track. My journey began with an insatiable curiosity for how things work under the hood. What started as simple HTML tweaks to personal blogs quickly blossomed into a profound obsession with full-stack architecture.</p>
+                    <p style="font-size: 1.2rem; color: var(--text-muted); margin-bottom: 1.5rem; line-height: 1.8;">Over the past decade, I've had the privilege of collaborating with dynamic startups, enterprise titans, and forward-thinking individuals. Through every project, my core ethos remains identical: construct sturdy systems that solve real problems, without sacrificing aesthetic magnificence.</p>
+                    <p style="font-size: 1.2rem; color: var(--text-muted); line-height: 1.8;">When I am away from my IDE, you'll probably find me experimenting with new recipes in the kitchen, trekking up local mountainsides, or digging into obscure sci-fi novels.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Matrix -->
+        <section class="section" style="background-color: var(--surface);">
+            <div class="section-title gs-reveal">
+                <h2>Technical <span>Arsenal.</span></h2>
+                <p class="hero-subtitle">The tools, languages, and frameworks I leverage daily.</p>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 3rem;">
+                
+                <div class="gs-reveal">
+                    <h3 style="font-family: var(--font-heading); font-size: 1.5rem; margin-bottom: 1.5rem; color: #fff; border-bottom: 2px solid var(--accent); display: inline-block; padding-bottom: 0.5rem;">Frontend</h3>
+                    <ul style="list-style: none; font-size: 1.1rem; color: var(--text-muted); line-height: 2;">
+                        <li>• JavaScript (ES6+) / TypeScript</li>
+                        <li>• React.js, Next.js, Redux</li>
+                        <li>• Vue.js, Vuex, Nuxt</li>
+                        <li>• HTML5, CSS3, SASS/LESS</li>
+                        <li>• Tailwind CSS, Bootstrap</li>
+                        <li>• WebGL & Canvas Animation</li>
+                    </ul>
+                </div>
+                
+                <div class="gs-reveal">
+                    <h3 style="font-family: var(--font-heading); font-size: 1.5rem; margin-bottom: 1.5rem; color: #fff; border-bottom: 2px solid var(--accent-secondary); display: inline-block; padding-bottom: 0.5rem;">Backend & DevOps</h3>
+                    <ul style="list-style: none; font-size: 1.1rem; color: var(--text-muted); line-height: 2;">
+                        <li>• Node.js, Express, Nest.js</li>
+                        <li>• Python, Django, Flask</li>
+                        <li>• PostgreSQL, MongoDB, Redis</li>
+                        <li>• GraphQL & REST API Design</li>
+                        <li>• Docker, Kubernetes, AWS</li>
+                        <li>• CI/CD Pipelines (Github Actions)</li>
+                    </ul>
+                </div>
+                
+                <div class="gs-reveal">
+                    <h3 style="font-family: var(--font-heading); font-size: 1.5rem; margin-bottom: 1.5rem; color: #fff; border-bottom: 2px solid var(--accent-tertiary); display: inline-block; padding-bottom: 0.5rem;">Design & Tools</h3>
+                    <ul style="list-style: none; font-size: 1.1rem; color: var(--text-muted); line-height: 2;">
+                        <li>• Figma, Sketch, Adobe XD</li>
+                        <li>• Adobe Photoshop & Illustrator</li>
+                        <li>• Git Version Control</li>
+                        <li>• Webpack, Vite, Parcel</li>
+                        <li>• Jest, Cypress, Mocha</li>
+                        <li>• Agile/Scrum Methodologies</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Timeline -->
+        <section class="section">
+            <div class="section-title gs-reveal" style="text-align: center;">
+                <h2>Professional <span>Journey.</span></h2>
+                <p class="hero-subtitle" style="margin: 0 auto;">A timeline of my formal roles and accomplishments.</p>
+            </div>
+            
+            <div class="timeline">
+                <!-- Job 1 -->
+                <div class="timeline-item gs-reveal">
+                    <div class="timeline-content">
+                        <span class="timeline-date">2023 - Present</span>
+                        <h3>Senior Frontend Engineer</h3>
+                        <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 0.5rem;"><strong>TechNova Inc, New York (Remote)</strong></p>
+                        <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.6;">Spearheaded the migration of legacy monolithic frontends into scalable micro-frontends using React and Single-SPA. Mentored junior devs, improved core rendering performance by 45%, and established strict UI auditing standards.</p>
+                    </div>
+                </div>
+                
+                <!-- Job 2 -->
+                <div class="timeline-item gs-reveal">
+                    <div class="timeline-content">
+                        <span class="timeline-date">2020 - 2023</span>
+                        <h3>Full Stack Developer</h3>
+                        <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 0.5rem;"><strong>FinServe Solutions, London</strong></p>
+                        <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.6;">Designed and developed massive-scale analytics dashboards using Vue.js for the interface and Python algorithms on the backend. Integrated complex real-time charting via WebSockets handling thousands of transactions per minute.</p>
+                    </div>
+                </div>
+                
+                <!-- Job 3 -->
+                <div class="timeline-item gs-reveal">
+                    <div class="timeline-content">
+                        <span class="timeline-date">2018 - 2020</span>
+                        <h3>Junior Web Developer</h3>
+                        <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 0.5rem;"><strong>Creative Mind Agency, San Diego</strong></p>
+                        <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.6;">Began my professional career building bespoke, animate-heavy marketing sites for high-end boutique clients. Gained extensive mastery over HTML5, CSS3, vanilla JS, and GSAP timeline construction.</p>
+                    </div>
+                </div>
+                
+                <!-- Education -->
+                <div class="timeline-item gs-reveal">
+                    <div class="timeline-content" style="border-color: var(--accent-secondary);">
+                        <span class="timeline-date" style="color: var(--accent-secondary);">2014 - 2018</span>
+                        <h3>BSc in Software Engineering</h3>
+                        <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 0.5rem;"><strong>University of Technology</strong></p>
+                        <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.6;">Graduated with honors. Led the university electronics and coding club. Final year project involved building an automated AI web-scraper for real-estate market prediction algorithms.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div style="max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 2rem;">
+                <div class="logo">Azlan Shah.</div>
+                <div>
+                    <a href="#" style="color: var(--text-main); text-decoration: none; margin-left: 1.5rem;">Twitter</a>
+                    <a href="#" style="color: var(--text-main); text-decoration: none; margin-left: 1.5rem;">LinkedIn</a>
+                    <a href="#" style="color: var(--text-main); text-decoration: none; margin-left: 1.5rem;">GitHub</a>
+                    <a href="#" style="color: var(--text-main); text-decoration: none; margin-left: 1.5rem;">Dribbble</a>
+                </div>
+            </div>
+            <p style="margin-top: 3rem; color: var(--text-muted);">&copy; 2026 Azlan Shah. All Rights Reserved. Crafted with passion & code.</p>
+        </footer>
+    </main>
+
+    <!-- GSAP Libraries for Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
